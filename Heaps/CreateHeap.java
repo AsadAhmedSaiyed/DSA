@@ -66,28 +66,7 @@ public class CreateHeap {
             return arr.get(0);
         }
     }
-    //wrong  add
-    static class h {
-        ArrayList<Integer> arr = new ArrayList<>();
-
-        public void add(int data) {
-            arr.add(data);
-            int x = arr.size() - 1;
-            while (x > 0) {
-                int par = (x - 1) / 2;
-                if(arr.get(x) < arr.get(par)) {
-                    int temp = arr.get(x);
-                    arr.set(x, arr.get(par));
-                    arr.set(x, temp);
-                    x = par;
-                }else{
-                    break;
-                }
-            }
-        }
-      
-    }
-
+   
     public static void main(String[] args) {
         heap h = new heap();
         h.add(3);
