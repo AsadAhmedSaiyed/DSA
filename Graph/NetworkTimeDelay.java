@@ -2,6 +2,10 @@ import java.util.ArrayList;
 import java.util.PriorityQueue;
 import java.util.Arrays;
 
+
+//intuition : signal is sent to all nodes at same time, and it is sent through shortest edge to respective nodes
+//total time is max of dist array so we can use dijkstra to calculate dist array and return max of dist array
+
 public class NetworkTimeDelay {
     static class Edge{
         int src;
